@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cdid motor parts and accessories</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0098fd;
+            color: #000000;
+            line-height: 1.6;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden; 
+        }
+        header {
+            <div style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw4VkCbjmIjp3NGuZPSVIzqBrGvkRFLr_9hQ&s'); padding: 70px;">
+    This div has a background image.
+</div>
+            background: #333;
+            color: #ffffff;
+            padding-top: 10px;
+            min-height: 100px;
+            border-bottom: #0779e4 3px solid;
+            text-align: center; 
+        }
+        nav {
+            background: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            text-transform: uppercase;
+            margin: 0 15px;
+        }
+        .main-content {
+            padding: 20px;
+            background: #fff;
+            margin-top: 20px;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to cdid motor parts and accessories</h1>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="main-content">
+            <h2>motor parts main-content</h2>
+            <p>Motor vehicle parts, components, accessories means any part, component or accessory from any vehicle propelled by means of an electric, gasoline, diesel, propane, or alcohol fueled engine. These materials are considered scrap if left randomly discarded on property.</p>
+            <p>Motorparts encompass a vast range of components for motorcycles, scooters, and mopeds, including engine parts, drivetrain components, bodywork, and electrical systems. These parts can be classified as either Original Equipment Manufacturer (OEM) or aftermarket.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>mao ni akong footer</p>
+    </footer>
+</body>
+</html>
