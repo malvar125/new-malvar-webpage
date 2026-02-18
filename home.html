@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HI, I'm Cedi Earl Malvar - Professional Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffffff 0%, #e3f2fd 50%, #bbdefb 100%);
+            color: #333333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            overflow: hidden; 
+        }
+        header {
+            background: #ffffff;
+            color: #000000;
+            padding: 60px 0;
+            margin-bottom: 0;
+            border-bottom: 1px solid #f0f0f0;
+            text-align: center;
+            position: relative;
+            box-shadow: none;
+        }
+        header h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+            letter-spacing: 0px;
+            color: #000000;
+        }
+        header p {
+            color: #999999;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: none;
+            box-shadow: none;
+            object-fit: cover;
+            display: block;
+        }
+        nav {
+            background: #ffffff;
+            color: #333333;
+            text-align: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: none;
+        }
+        nav a {
+            color: #333333;
+            text-decoration: none;
+            text-transform: capitalize;
+            margin: 0 25px;
+            font-size: 0.95em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #000000;
+            transition: width 0.3s ease;
+        }
+        nav a:hover {
+            color: #000000;
+        }
+        nav a:hover::after {
+            width: 100%;
+        }
+        .main-content {
+            padding: 60px 50px;
+            background: #ffffff;
+            margin: 50px 0;
+            border-radius: 8px;
+            border: 1px solid #f0f0f0;
+            box-shadow: none;
+        }
+        .main-content h2 {
+            color: #000000;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 0px;
+        }
+        .main-content p {
+            color: #666666;
+            margin-bottom: 15px;
+            text-align: left;
+            line-height: 1.8;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .portfolio-item {
+            background: #ffffff;
+            border: none;
+            border-radius: 0px;
+            padding: 0;
+            transition: all 0.3s ease;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        .portfolio-item:hover {
+            transform: translateY(0px);
+            border-bottom: 2px solid #000000;
+            box-shadow: none;
+        }
+        .portfolio-item h3 {
+            color: #000000;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .portfolio-item p {
+            color: #777777;
+            font-size: 0.95em;
+        }
+        .hero-greeting {
+            background: #ffffff;
+            padding: 80px 40px;
+            margin: 50px 0;
+            border-radius: 0px;
+            text-align: center;
+            box-shadow: none;
+        }
+        .hero-greeting h2 {
+            font-size: 3.2em;
+            color: #000000;
+            font-weight: 700;
+            letter-spacing: -1px;
+            margin: 0;
+            line-height: 1.1;
+        }
+        footer {
+            background: #ffffff;
+            color: #999999;
+            text-align: center;
+            padding: 50px 0;
+            margin-top: 60px;
+            border-top: 1px solid #f0f0f0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hi, I'm Cedi Earl Malvar</h1>
+        <p style="font-size: 1.1em; color: #999999; margin-top: 10px; font-weight: 300;">Professional Portfolio</p>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="home.html">Home</a>
+            <a href="index.html">Portfolio</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-greeting">
+            <h2>Welcome to My Portfolio</h2>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="main-content">
+            <h2>Hi, I'm Cedi Earl Malvar</h2>
+            <p>Welcome to my professional portfolio. I'm a passionate professional dedicated to creating innovative solutions and delivering exceptional results. On this site, you'll find information about my work, skills, and how to get in touch with me.</p>
+            <p>Explore my portfolio to see my recent projects, learn more about my background, and discover how I can help bring your ideas to life.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio. cedi.malvar@urios.ph.com</p>
+    </footer>
+</body>
+</html>

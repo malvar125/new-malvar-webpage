@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Cedi Earl Malvar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffffff 0%, #e3f2fd 50%, #bbdefb 100%);
+            color: #333333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            overflow: hidden; 
+        }
+        header {
+            background: #ffffff;
+            color: #000000;
+            padding: 60px 0;
+            margin-bottom: 0;
+            border-bottom: 1px solid #f0f0f0;
+            text-align: center;
+            position: relative;
+            box-shadow: none;
+        }
+        header h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+            letter-spacing: 0px;
+            color: #000000;
+        }
+        header p {
+            color: #999999;
+        }
+        nav {
+            background: #ffffff;
+            color: #333333;
+            text-align: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: none;
+        }
+        nav a {
+            color: #333333;
+            text-decoration: none;
+            text-transform: capitalize;
+            margin: 0 25px;
+            font-size: 0.95em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #000000;
+            transition: width 0.3s ease;
+        }
+        nav a:hover {
+            color: #000000;
+        }
+        nav a:hover::after {
+            width: 100%;
+        }
+        .main-content {
+            padding: 60px 50px;
+            background: #ffffff;
+            margin: 50px 0;
+            border-radius: 8px;
+            border: 1px solid #f0f0f0;
+            box-shadow: none;
+        }
+        .main-content h2 {
+            color: #000000;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 0px;
+        }
+        .main-content p {
+            color: #666666;
+            margin-bottom: 15px;
+            text-align: left;
+            line-height: 1.8;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        .portfolio-item {
+            background: #ffffff;
+            border: none;
+            border-radius: 8px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+        .portfolio-item:hover {
+            transform: translateY(-4px);
+            border-color: #1976d2;
+            box-shadow: 0 8px 16px rgba(25, 118, 210, 0.08);
+        }
+        .portfolio-item h3 {
+            color: #1976d2;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .portfolio-item p {
+            color: #777777;
+            font-size: 0.95em;
+        }
+        footer {
+            background: #ffffff;
+            color: #999999;
+            text-align: center;
+            padding: 50px 0;
+            margin-top: 60px;
+            border-top: 1px solid #f0f0f0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <p style="font-size: 1.1em; color: #999999; margin-top: 10px; font-weight: 300;">Featured Projects & Work</p>
+    </header>
+
+    <nav>
+        <div class="container">
+            <a href="home.html">Home</a>
+            <a href="index.html">Portfolio</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="main-content">
+            <h2>My Work</h2>
+            <p>Welcome to my portfolio. Here you'll find a collection of my recent projects and professional work. I specialize in creating innovative solutions and delivering high-quality results across various domains.</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <h3>Project One</h3>
+                    <p>Description of your first project. Highlight key achievements, technologies used, and the impact of your work.</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Project Two</h3>
+                    <p>Description of your second project. Showcase your skills and expertise in creating professional solutions.</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Project Three</h3>
+                    <p>Description of your third project. Demonstrate your ability to deliver results and drive business value.</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Project Four</h3>
+                    <p>Additional project showcasing your versatility and range of expertise in different areas.</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Project Five</h3>
+                    <p>Another successful project demonstrating your commitment to excellence and innovation.</p>
+                </div>
+                <div class="portfolio-item">
+                    <h3>Project Six</h3>
+                    <p>Latest project that showcases your technical skills and creative problem-solving abilities.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio. cedi.malvar@urios.ph.com</p>
+    </footer>
+</body>
+</html>
